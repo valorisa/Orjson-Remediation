@@ -1,4 +1,4 @@
-<#
+﻿<#
 .SYNOPSIS
   Inventorie les installations Python d'orjson et, avec -Remediate, les remplace par meteorjson.
 .NOTES

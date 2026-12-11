@@ -1,4 +1,4 @@
-<#
+﻿<#
 .SYNOPSIS
   Réécrit les imports orjson en meteorjson dans les fichiers .py d'un dossier.
 .DESCRIPTION
