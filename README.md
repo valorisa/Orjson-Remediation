@@ -67,7 +67,7 @@ Pour chaque environnement trouvé, le script :
 
 Statuts possibles dans le rapport : `AUDIT`, `REMEDIATED`, `SKIPPED_REQUIRED_BY`, `NO_INTERPRETER`, `FAILED`.
 
-Pour épingler une version de `meteorjson`, vérifie d'abord les versions disponibles sur [PyPI](https://pypi.org/project/meteorjson), puis :
+Au 11 décembre 2026, la seule version publiée de `meteorjson` constatée avec `pip index versions meteorjson` est la 3.13.0. Pour épingler une version de `meteorjson`, vérifie d'abord les versions disponibles sur [PyPI](https://pypi.org/project/meteorjson), puis :
 
 ```powershell
 pwsh -File .\scripts\Invoke-OrjsonRemediation.ps1 -Remediate -Requirement 'meteorjson==X.Y.Z'
