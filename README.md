@@ -4,7 +4,7 @@ Scripts PowerShell pour **inventorier** les installations de la bibliothèque Py
 
 > **État au 11 décembre 2026** : aucune version corrigée d'`orjson` n'existe. Rétrograder vers une version plus ancienne n'est pas une solution (voir [Failles concernées](#failles-concernées)).
 
-> **Avertissement** : ces scripts n'ont pas été testés sur un parc réel. Valide-les sur une machine pilote, en mode audit, avant toute remédiation.
+> **Avertissement** : ces scripts n'ont été testés que sous Linux (PowerShell 7.4.6, interpréteurs Python simulés), jamais sous Windows ni sur un parc réel. Valide-les sur une machine pilote, en mode audit, avant toute remédiation.
 
 ## Contexte
 
@@ -125,4 +125,4 @@ Mesures intermédiaires (CERT/CC) contre les failles du sérialiseur : valider l
 
 ## Licence
 
-À définir.
+Distribué sous licence MIT. Voir le fichier [LICENSE](LICENSE).
