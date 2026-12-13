@@ -116,10 +116,22 @@ Relis le diff (`git diff`) et lance ta suite de tests : un remplacement textuel 
 
 Mesures intermédiaires (CERT/CC) contre les failles du sérialiseur : valider les données passées à `orjson.dumps()`, limiter la profondeur d'imbrication à moins de 200 niveaux, contrôler les tableaux NumPy avant sérialisation, exécuter `orjson` avec le minimum de privilèges dans un bac à sable. Aucune mesure intermédiaire n'est indiquée contre la faille d'analyse, hormis le changement de bibliothèque.
 
+## Projets concernés
+
+Au 11 décembre 2026, Home Assistant a publié des versions qui remplacent `orjson` par `meteorjson` :
+
+| Projet | Version | Source |
+|---|---|---|
+| Home Assistant Core | 2026.12.2 | Annonce officielle de Home Assistant (11 décembre 2026) |
+| Home Assistant Supervisor | 2026.12.2 (installé avec le Core sous Home Assistant OS) | Même annonce |
+
+Nabu Casa a désactivé l'accès distant via Home Assistant Link pour les installations en 2026.12.1 ou antérieures, jusqu'à la mise à jour. D'autres projets de l'écosystème ont publié des correctifs (Music Assistant 2.10.16, d'après la presse spécialisée) : vérifie auprès de chaque projet, cette liste n'est pas exhaustive.
+
 ## Références
 
 - Trail of Bits, [Unpatched critical vulnerabilities in orjson](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/) (10 décembre 2026)
 - CERT/CC, [VU#691395](https://kb.cert.org/vuls/id/691395)
+- Home Assistant, [Critical security update in Home Assistant 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) et [alerte orjson](https://alerts.home-assistant.io/alerts/orjson/)
 - The Hacker News, [Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws](https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html)
 - [`meteorjson` sur GitHub](https://github.com/trailofbits/meteorjson/) et [sur PyPI](https://pypi.org/project/meteorjson)
 
